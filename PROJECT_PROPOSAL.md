@@ -447,5 +447,3 @@ sudo target/debug/lumen-cli
 - IEEE 802.11 CSMA/CA specification
 
 ---
-
-**Ready to build. Let's go.**
